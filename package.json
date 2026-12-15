@@ -1,0 +1,24 @@
+{
+  "name": "@roint/contracts",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "ROInt on-chain contracts for Peaq: node registry, tROINT test reward, and cumulative Merkle reward claims",
+  "scripts": {
+    "compile": "hardhat build",
+    "test": "hardhat test",
+    "deploy:agung": "hardhat run scripts/deploy-agung.ts --network agung"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^4.0.0",
+    "@openzeppelin/contracts": "5.2.0",
+    "chai": "^6.3.0",
+    "hardhat": "^3.21.0",
+    "mocha": "^12.0.0",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}

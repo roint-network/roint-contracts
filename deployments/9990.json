@@ -1,0 +1,24 @@
+{
+  "chainId": 9990,
+  "deployedAt": "2026-10-31T11:23:24.636Z",
+  "admin": "0x91B734585b6d819b772EC251041de8880698BfAc",
+  "publisher": "0xdfAeC4F07E5d89612464d74Babf88ddE216D4738",
+  "contracts": {
+    "NodeRegistry": {
+      "address": "0x90C38b1B6E66509A0236397E8410A25A738086a1",
+      "tx": "0x3cc7924698e4d750f55dcfd805251d9d480db4f915e02f33f8b451518ae350b7"
+    },
+    "ROIntToken": {
+      "address": "0xCe757B064F383A91d6edAaf1c8B62F96A29e9121",
+      "tx": "0x88acc09aafdc709ffdea27b2af7de3b2b7c1efc436837253ccbe9e148eb600ff",
+      "cap": "1000000000000000000000000000"
+    },
+    "RewardDistributor": {
+      "address": "0x8fFdb08474c084B65f5ecFA38f6a7E96DfC051BE",
+      "tx": "0xa434599a60943624c9f1114c0f35f90cec9c214259e72f693f74f5f6708e87d7",
+      "delaySeconds": 600,
+      "maxIncrease": "1000000000000000000000000"
+    }
+  },
+  "minterGrantTx": "0xf984c63a2ed4a9557f394b45d51cb6e65c9fcd5d96d88359f3e5f753aac98764"
+}
