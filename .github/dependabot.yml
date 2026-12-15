@@ -9,3 +9,7 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
+    ignore:
+      # Kept on the version the deployed contracts were compiled with, so the source matches
+      # the verified bytecode on Peaq Agung. Upgrade it deliberately with a new deployment.
+      - dependency-name: "@openzeppelin/contracts"
