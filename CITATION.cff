@@ -1,0 +1,19 @@
+# How to cite this repository. GitHub shows it as "Cite this repository".
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "ROInt smart contracts on Peaq"
+type: software
+authors:
+  - name: "ROInt.network contributors"
+    website: "https://roint.network"
+abstract: "Solidity contracts for ROInt on the Peaq Agung testnet: NodeRegistry (chip-signed node identity), the tROINT test token, and RewardDistributor (Merkle claims)."
+repository-code: "https://github.com/roint-network/roint-contracts"
+url: "https://roint.network"
+license: Apache-2.0
+keywords:
+  - "Solidity"
+  - "Peaq"
+  - "DePIN"
+  - "smart contracts"
+version: "0.1.0"
+date-released: 2026-12-15
